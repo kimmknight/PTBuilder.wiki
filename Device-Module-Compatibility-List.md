@@ -1,4 +1,4 @@
-**Note:** This list has been derived from the Packet Tracer API. It contains compatible modules that may not be available for a particular device in the Packet Tracer GUI. These can be added and used anyway.
+**Note:** This list is derived from the Packet Tracer API. It contains compatible modules that may not be available for a particular device in the Packet Tracer GUI. These can be added and used anyway.
 
 | Device Model | Device Type | Compatible Modules |
 | ------------ | ----------- | ------------------ |
