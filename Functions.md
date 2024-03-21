@@ -1,14 +1,16 @@
-### addDevice (deviceName, deviceModel, x, y)
+### addDevice
+_( deviceName, deviceModel, x, y )_
 
-Adds a device to the logical workspace.
+* Adds a device to the logical workspace.
 
 Example:
 
 `addDevice("R1","2911",100,100)`
 
-### addModule (deviceName, slot, model)
+### addModule
+_( deviceName, slot, model )_
 
-Adds a module to a device.
+* Adds a module to a device.
 
 Examples:
 
@@ -16,22 +18,25 @@ Examples:
 
 `addModule("R1","0/0/0","GLC-TE")`
 
-### addLink (device1Name, device1Interface, device2Name, device2Interface, linkType)
+### addLink
+_( device1Name, device1Interface, device2Name, device2Interface, linkType )_
 
-Create a link between two devices.
+* Create a link between two devices.
 
 Example:
 
 `addLink("R1","GigabitEthernet0/0","S1","GigabitEthernet0/1", "straight")`
 
-### configureIosDevice (deviceName, commands)
+### configureIosDevice
+_( deviceName, commands )_
 
-Sends configuration commands to a Cisco IOS device.
+* Sends configuration commands to a Cisco IOS device.
 
 `configureIosDevice("R2", "hostname R1\ninterface GigabitEthernet0/1\nno shutdown")`
 
-### configurePcIp (deviceName, [dhcpEnabled], [ipaddress], [subnetMask], [defaultGateway], [dnsServer])
+### configurePcIp
+_( deviceName, [dhcpEnabled], [ipaddress], [subnetMask], [defaultGateway], [dnsServer] )_
 
-Configures the IP address settings on a PC or Server.
+* Configures the IP address settings on a PC or Server.
 
 `configurePcIp("PC1", false, "192.168.0.10", "255.255.255.0", "192.168.0.1")`
