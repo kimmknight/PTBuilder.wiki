@@ -39,6 +39,8 @@ _( deviceName, commands )_
 
 Sends configuration commands to a Cisco IOS device.
 
+Example:
+
 `configureIosDevice("R2", "hostname R1\ninterface GigabitEthernet0/1\nno shutdown")`
 
 ### configurePcIp
@@ -48,4 +50,30 @@ Configures the IP address settings on a PC or Server.
 
 - All parameters except _deviceName_ are optional, however, if an _ipAddress_ is specified, a _subnetMask_ should also be specified
 
+Example:
+
 `configurePcIp("PC1", false, "192.168.0.10", "255.255.255.0", "192.168.0.1")`
+
+### getDevices
+_( [filter] )_
+
+Returns the names of devices in the current network as an array of strings.
+
+- If _filter_ is not specified, the names of _all_ devices will be returned
+- _filter_ can be specified as a string, a number, an array of strings, or an array of numbers
+
+Examples:
+
+`getDevices("router")`
+
+`getDevices(0)`
+
+`getDevices([switch, router, multilayerswitch])`
+
+`getDevices([0, 1, 16])`
+
+```
+for (var device of getDevices(["router","switch","multilayerswitch"])) {
+    configureIosDevice(device, "enable secret class");
+}
+```
