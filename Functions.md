@@ -55,14 +55,16 @@ Example:
 `configurePcIp("PC1", false, "192.168.0.10", "255.255.255.0", "192.168.0.1")`
 
 ### getDevices
-_( [filter] )_
+_( [filter], [startsWith] )_
 
 Returns the names of devices in the current network as an array of strings.
 
-- _filter_ should be the type(s) of device you want returned
+- _filter_ optionally specifies the type(s) of device you want returned
 - _filter_ can be specified as a string, a number (ID), an array of strings, or an array of numbers
 - If _filter_ is not specified, _all_ devices will be returned
 - Device type can be specified from [this list of device types](https://github.com/kimmknight/PTBuilder/wiki/Device-Types)
+- _startsWith_ optionally specifies a string that the device name must start with
+  - For example: Return devices from _HQ_ by specifying "HQ-" (only works if devices are named accordingly)
 
 Examples:
 
@@ -73,6 +75,8 @@ Examples:
 `getDevices(["switch", "router", "multilayerswitch"])`
 
 `getDevices([0, 1, 16])`
+
+`getDevices("switch", "HQ-")`
 
 ```
 for (var device of getDevices(["router","switch","multilayerswitch"])) {
