@@ -1,39 +1,41 @@
-- Router
-- Switch
-- Cloud
-- Bridge
-- Hub
-- Repeater
-- CoAxialSplitter
-- AccessPoint
-- Pc
-- Server
-- Printer
-- WirelessRouter
-- IpPhone
-- DslModem
-- CableModem
-- RemoteNetwork
-- MultiLayerSwitch
-- Laptop
-- TabletPC
-- Pda
-- WirelessEndDevice
-- WiredEndDevice
-- TV
-- HomeVoip
-- AnalogPhone
-- MultiUser
-- ASA
-- IoE
-- HomeGateway
-- CellTower
-- CiscoAccessPoint
-- CentralOfficeServer
-- EmbeddedCiscoAccessPoint
-- Sniffer
-- MCU
-- SBC
-- Thing
-- MCUComponent
-- EmbeddedServer
+| ID | Type |
+| -- | ---- |
+| 0 | Router |
+| 1 | Switch |
+| 2 | Cloud |
+| 3 | Bridge |
+| 4 | Hub |
+| 5 | Repeater |
+| 6 | CoaxialSplitter |
+| 7 | AccessPoint |
+| 8 | PC |
+| 9 | Server |
+| 10 | Printer |
+| 11 | WirelessRouter |
+| 12 | IPPhone |
+| 13 | DSLModem |
+| 14 | CableModem |
+| 15 | RemoteNetwork |
+| 16 | MultiLayerSwitch |
+| 17 | Laptop |
+| 18 | TabletPC |
+| 19 | PDA |
+| 20 | WirelessEndDevice |
+| 21 | WiredEndDevice |
+| 22 | TV |
+| 23 | HomeVoip |
+| 24 | AnalogPhone |
+| 25 | MultiUser |
+| 26 | ASA |
+| 27 | IoE |
+| 28 | HomeGateway |
+| 29 | CellTower |
+| 30 | CiscoAccessPoint |
+| 31 | CentralOfficeServer |
+| 32 | EmbeddedCiscoAccessPoint |
+| 33 | Sniffer |
+| 34 | MCU |
+| 35 | SBC |
+| 36 | Thing |
+| 37 | MCUComponent |
+| 38 | EmbeddedServer |
