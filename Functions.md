@@ -59,8 +59,10 @@ _( [filter] )_
 
 Returns the names of devices in the current network as an array of strings.
 
-- If _filter_ is not specified, the names of _all_ devices will be returned
-- _filter_ can be specified as a string, a number, an array of strings, or an array of numbers
+- _filter_ should be the type(s) of device you want returned
+- _filter_ can be specified as a string, a number (ID), an array of strings, or an array of numbers
+- If _filter_ is not specified, _all_ devices will be returned
+- Device type can be specified from [this list of device types](https://github.com/kimmknight/PTBuilder/wiki/Device-Types)
 
 Examples:
 
@@ -68,7 +70,7 @@ Examples:
 
 `getDevices(0)`
 
-`getDevices([switch, router, multilayerswitch])`
+`getDevices(["switch", "router", "multilayerswitch"])`
 
 `getDevices([0, 1, 16])`
 
